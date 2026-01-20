@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Добавить слово</title>
+</head>
+<body>
+ <h1>Добавить новое слово</h1>
+    <form method="POST">
+        {% csrf_token %}
+        <label>Слово на иностранном языке:</label><br>
+        <input type="text" name="word1" required><br><br>
+
+        <label>Перевод:</label><br>
+        <input type="text" name="word2" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+    <br>
+    <a href="/home/">Вернуться на главную</a>
+</body>
+</html>
